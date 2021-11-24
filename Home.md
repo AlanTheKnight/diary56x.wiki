@@ -1,0 +1,1 @@
+# Diary56x wiki
