@@ -13,8 +13,6 @@ First of all, you need to install some tools:
 
 Then you can clone the repository and move on to next steps.
 
-![alt](images/1.png)
-
 ### Recommended VSCode plugins
 
 As long as we don't use IDE, we need some tools for
@@ -50,10 +48,6 @@ poetry run python manage.py migrate
 poetry run python manage.py createsuperuser
 ```
 
-![alt](images/2.png)
-![alt](images/4.png)
-![alt](images/5.png)
-
 Then you need to install dependencies for frontend.
 
 ```bash
@@ -62,8 +56,6 @@ cd frontend
 # Install NPM packages
 yarn
 ```
-
-![alt](images/3.png)
 
 ### Server setup
 
@@ -75,8 +67,6 @@ cd diary56x
 # Django server
 poetry run python manage.py runserver
 ```
-
-![alt](images/6.png)
 
 Open up a new terminal, move to the root folder.
 
